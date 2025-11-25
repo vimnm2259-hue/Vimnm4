@@ -1,0 +1,100 @@
+body{
+  background-color:#BDDA7A;
+  width: 1240px;
+  height: 450px;
+  padding: 90px 120px 90px 120px;
+  gap: 90px;
+}
+
+.title1{
+  font-size: 70px;
+  color:  #FFFFFF;
+
+}
+.kartochkalar{ 
+  display: flex;
+  gap: 80px;
+  list-style: none;
+  margin:80px 80px 80px 80px ;
+  
+}
+.kartochka1{ 
+  
+  background-color:  #FFFFFF;
+  gap: 20px;
+  width: max-content;
+  height: 354;
+  border-radius: 30px;
+  border:1px;
+  padding: 35px 40px 35px 40px;
+  
+
+
+}
+.img1{ 
+  width: 214px;
+  height: 145px;
+
+}
+.title2{ 
+  color: #FFFFFF;
+
+}
+.p1{
+
+}
+.kartochka2{ 
+  
+  background-color:  #FFFFFF;
+  gap: 20px;
+  width: max-content;
+  height: 354;
+  border-radius: 30px;
+  border:1px;
+  padding: 35px 40px 35px 40px;
+  
+
+
+}
+.img2{ 
+  width: 214px;
+  height: 145px;
+
+}
+.title3{ 
+  color: #FFFFFF;
+
+}
+.p2{
+
+}
+
+
+
+
+.kartochka3{ 
+  
+  background-color:  #FFFFFF;
+  gap: 20px;
+  width: max-content;
+  height: 354;
+  border-radius: 30px;
+  border:1px;
+  padding: 35px 40px 35px 40px;
+  
+
+
+}
+.img3{ 
+  width: 214px;
+  height: 145px;
+
+}
+.title4{ 
+  color: #FFFFFF;
+
+}
+.p3{
+
+}
+
